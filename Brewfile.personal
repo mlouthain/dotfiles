@@ -1,0 +1,67 @@
+# Cloud & Kubernetes
+brew "awscli"
+brew "azure-cli"
+brew "kubernetes-cli"
+brew "helm"
+brew "k9s"
+brew "k3d"
+brew "colima"
+brew "crossplane"
+brew "argo"
+brew "kyverno"
+brew "cloudflare-wrangler"
+
+cask "gcloud-cli"
+
+
+# Development
+brew "gh"
+brew "mise"
+
+
+# Editors
+cask "cursor"
+cask "visual-studio-code"
+
+
+# Utilities
+brew "fzf"
+
+cask "rectangle"
+
+
+# Browsers
+cask "firefox"
+cask "google-chrome"
+cask "vivaldi"
+
+
+# Communication
+cask "slack"
+cask "discord"
+cask "whatsapp"
+
+
+# Media
+cask "spotify"
+cask "obs"
+cask "steam"
+cask "battle-net"
+cask "sonos"
+
+
+# Security
+cask "burp-suite"
+
+
+# Proton
+cask "proton-drive"
+cask "proton-mail"
+cask "proton-pass"
+cask "protonvpn"
+
+
+# AI
+cask "claude"
+cask "claude-code"
+
